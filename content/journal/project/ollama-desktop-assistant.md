@@ -12,6 +12,7 @@ createdAt: "2027-01-02T14:15:21.151Z"
 publishedAt: "2027-01-02T14:25:10.120Z"
 pinned: false
 author: "LuvZian"
+coverImage: "/images/journal/a0cd859d-6f0d-4b7d-88e0-b8991a145e16/72c33e3b3dfb98a3143e9532.webp"
 ---
 
 ## 오늘 배운 내용
